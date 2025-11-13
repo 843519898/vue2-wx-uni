@@ -1,0 +1,83 @@
+<template>
+  <u-popup :show="show" mode="center" round="28rpx" :safe-area-inset-bottom="false" @close="onClose">
+    <img src="@cdn?0eaa8b9b5a8e" class="w-32 h-32 top-32 right-32 absolute" alt="" @click="onClose" />
+    <div class="px-32 pt-48 pb-24">
+      <div class="text-#333 text-40 font-600 text-center">数据说明</div>
+      <div class="w-586 mt-36">
+        <div style="max-height: 50vh" class="overflow-y-auto">
+          <div class="mx-16">
+            <div class="text-28 leading-44">
+              <div class="text-#333 font-500">总销售额</div>
+              <div class="text-#666">所有订单付款金额的和</div>
+            </div>
+            <div class="mt-16 text-28 leading-44">
+              <div class="text-#333 font-500">总订单数</div>
+              <div class="text-#666">所有状态的订单总数</div>
+            </div>
+            <div class="mt-16 text-28 leading-44">
+              <div class="text-#333 font-500">预估佣金</div>
+              <div class="text-#666">所有订单的预估佣金收入</div>
+            </div>
+            <div class="mt-16 text-28 leading-44">
+              <div class="text-#333 font-500">有效销售额</div>
+              <div class="text-#666">
+                除退款订单外，所有订单付款金额之和，有效销售金额=用户实付金额-运费-税费-退款
+              </div>
+            </div>
+            <div class="mt-16 text-28 leading-44">
+              <div class="text-#333 font-500">有效订单数</div>
+              <div class="text-#666">除退款订单外，所有状态的订单总数全部</div>
+            </div>
+            <div class="mt-16 text-28 leading-44">
+              <div class="text-#333 font-500">有效佣金(预估)</div>
+              <div class="text-#666">除退款订单外，所有订单的预估佣金收入</div>
+            </div>
+            <div class="mt-16 text-28 leading-44">
+              <div class="text-#333 font-500">退款销售额</div>
+              <div class="text-#666">所有退款订单的退款金额之和</div>
+            </div>
+            <div class="mt-16 text-28 leading-44">
+              <div class="text-#333 font-500">退款订单</div>
+              <div class="text-#666">所有退款订单总数</div>
+            </div>
+            <div class="mt-16 text-28 leading-44">
+              <div class="text-#333 font-500">退款率</div>
+              <div class="text-#666">退款率=退款订单/总订单数</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div>
+      <div class="h-2 w-full bg-#EBEDF0"></div>
+      <div class="mx-60 py-28 relative">
+        <div
+          class="w-full h-90 rounded-16 bg-#ff5628 text-28 text-#fff font-600 text-center leading-90 active:opacity-80"
+          @click="onClose"
+        >
+          我知道了
+        </div>
+      </div>
+    </div>
+  </u-popup>
+</template>
+
+<script>
+export default {
+  data() {
+    return {
+      show: false
+    }
+  },
+  methods: {
+    open() {
+      this.show = true
+    },
+    onClose() {
+      this.show = false
+    }
+  }
+}
+</script>
+
+<style lang="scss" scoped></style>

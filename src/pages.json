@@ -1,0 +1,2156 @@
+{
+  "easycom": {
+    "^u-(.*)": "uview-ui/components/u-$1/u-$1.vue"
+  },
+  "insetLoader": {
+    "config": {
+      "toast": "<points-toast ref='pointsToastRef' />",
+      "waterMark": "<water-mark />"
+    },
+    "label": ["toast", "waterMark"],
+    "rootEle": "div"
+  },
+  "pages": [
+    {
+      "path": "pages/index/index",
+      "meta": {
+        "pageName": "首页"
+      },
+      "style": {
+        "navigationBarTitleText": "蝉选",
+        "backgroundColor": "#FFF",
+        "navigationStyle": "custom",
+        "onReachBottomDistance": 20,
+        "enablePullDownRefresh": false,
+        "navigationBarTextStyle": "white"
+      },
+      "lazyCodeLoading": "requiredComponents"
+    },
+    {
+      "path": "pages/order/index",
+      "meta": {
+        "pageName": "订单分析"
+      },
+      "style": {
+        "navigationBarTitleText": "订单分析",
+        "navigationStyle": "custom",
+        "backgroundColor": "#FFFFFF",
+        "onReachBottomDistance": 20,
+        "enablePullDownRefresh": true,
+        "navigationBarBackgroundColor": "#ffffff",
+        "navigationBarTextStyle": "black"
+      },
+      "lazyCodeLoading": "requiredComponents"
+    },
+    {
+      "path": "pages/goods/detail",
+      "meta": {
+        "pageName": "商品详情"
+      },
+      "style": {
+        "navigationBarTitleText": "商品详情",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/goods/commont-more",
+      "meta": {
+        "pageName": "详情"
+      },
+      "style": {
+        "navigationStyle": "custom",
+        "navigationBarTitleText": "详情"
+      }
+    },
+    {
+      "path": "pages/materialLibrary/index",
+      "meta": {
+        "pageName": "素材"
+      },
+      "style": {
+        "navigationBarTitleText": "素材",
+        "navigationStyle": "custom",
+        "backgroundColor": "#FFF",
+        "onReachBottomDistance": 20,
+        "enablePullDownRefresh": false
+      }
+    },
+    {
+      "path": "pages/ding/index",
+      "meta": {
+        "pageName": "盯对标"
+      },
+      "style": {
+        "navigationBarTitleText": "盯对标",
+        "navigationStyle": "custom",
+        "backgroundColor": "#FFF",
+        "onReachBottomDistance": 20,
+        "enablePullDownRefresh": false
+      }
+    },
+    {
+      "path": "pages/task-center/index",
+      "meta": {
+        "pageName": "任务中心"
+      }
+    },
+    {
+      "path": "pages/task-center/detail",
+      "meta": {
+        "pageName": "任务详情"
+      },
+      "style": {
+        "navigationBarTitleText": "任务详情"
+      }
+    },
+    {
+      "path": "pages/mine/index",
+      "meta": {
+        "pageName": "我的"
+      },
+      "style": {
+        "navigationBarTitleText": "我的",
+        "navigationStyle": "custom",
+        "backgroundColor": "#F5F5F5",
+        "enablePullDownRefresh": true,
+        "navigationBarBackgroundColor": "#ffffff",
+        "navigationBarTextStyle": "black"
+      }
+    }
+  ],
+  "subPackages": [
+    {
+      "root": "pages_common",
+      "pages": [ 
+        {
+        "path": "index"
+        }
+      ]
+    },
+    {
+      "root": "pagesA",
+      "pages": [
+        {
+          "path": "common/login/index",
+          "meta": {
+            "pageName": "登录"
+          },
+          "style": {
+            "navigationBarTitleText": "登录"
+          }
+        },
+        {
+          "path": "common/login/login",
+          "meta": {
+            "pageName": "密码登录"
+          },
+          "style": {
+            "navigationStyle": "custom",
+            "navigationBarTitleText": "密码登录",
+            "backgroundColor": "#fff"
+          }
+        },
+        {
+          "path": "common/login/register",
+          "meta": {
+            "pageName": "验证码登录"
+          },
+          "style": {
+            "navigationStyle": "custom",
+            "navigationBarTitleText": "验证码登录",
+            "backgroundColor": "#fff"
+          }
+        },
+        {
+          "path": "common/login/select",
+          "meta": {
+            "pageName": "绑定账号"
+          },
+          "style": {
+            "navigationBarTitleText": "绑定账号"
+          }
+        },
+        {
+          "path": "common/login/new",
+          "meta": {
+            "pageName": "创建新账号"
+          },
+          "style": {
+            "navigationBarTitleText": "创建新账号"
+          }
+        },
+        {
+          "path": "common/login/bind",
+          "meta": {
+            "pageName": "绑定已有账号"
+          },
+          "style": {
+            "navigationBarTitleText": "绑定已有账号"
+          }
+        },
+        {
+          "path": "common/maintain",
+          "meta": {
+            "pageName": "维护中"
+          },
+          "style": {
+            "navigationBarTitleText": "维护中",
+            "backgroundColor": "#F5F5F5"
+          }
+        },
+        {
+          "path": "common/webview",
+          "meta": {
+            "pageName": "公用webview"
+          },
+          "style": {
+            "navigationBarTitleText": "蝉选"
+          }
+        },
+        {
+          "path": "slideVerify/index",
+          "meta": {
+            "pageName": "滑块验证"
+          },
+          "style": {
+            "navigationBarTitleText": "滑块验证",
+            "backgroundColor": "#fff"
+          }
+        },
+        {
+          "path": "query/index",
+          "meta": {
+            "pageName": "搜索"
+          },
+          "style": {
+            "navigationBarTitleText": "搜索",
+            "navigationStyle": "custom"
+          }
+        },
+        {
+          "path": "selectGoods/index",
+          "meta": {
+            "pageName": "选品库"
+          },
+          "style": {
+            "navigationBarTitleText": "选品库",
+            "backgroundColor": "#F5F5F5",
+            "enablePullDownRefresh": false,
+            "navigationStyle": "custom"
+          }
+        },
+        //        {
+        //          "path": "commission/index",
+        //          "meta": {
+        //            "pageName": "查高佣"
+        //          },
+        //          "style": {
+        //            "navigationBarTitleText": "查高佣",
+        //            "onReachBottomDistance": 20,
+        //            "backgroundColor": "#F5F5F5"
+        //          }
+        //        },
+        {
+          "path": "welfare/index",
+          "meta": {
+            "pageName": "福利品"
+          },
+          "style": {
+            "navigationBarTitleText": "福利品",
+            "backgroundColor": "#F5F5F5",
+            "enablePullDownRefresh": false
+          }
+        },
+        {
+          "path": "welfare/highCommissionGroup",
+          "meta": {
+            "pageName": "高佣团"
+          },
+          "style": {
+            "navigationBarTitleText": "高佣团",
+            "backgroundColor": "#F5F5F5",
+            "enablePullDownRefresh": false
+          }
+        },
+        {
+          "path": "singleBlasting/index",
+          "meta": {
+            "pageName": "通知管理"
+          },
+          "style": {
+            "navigationBarTitleText": "通知管理",
+            "backgroundColor": "#F5F5F5",
+            "enablePullDownRefresh": false
+          }
+        },
+        {
+          "path": "singleBlasting/follow-wechat",
+          "meta": {
+            "pageName": "关注公众号"
+          },
+          "style": {
+            "navigationBarTitleText": "关注公众号",
+            "backgroundColor": "#F5F5F5",
+            "enablePullDownRefresh": false
+          }
+        },
+        {
+          "path": "singleBlasting/single-set-blasting",
+          "meta": {
+            "pageName": "爆单设置"
+          },
+          "style": {
+            "navigationBarTitleText": "爆单设置",
+            "backgroundColor": "#F5F5F5",
+            "enablePullDownRefresh": false
+          }
+        },
+        {
+          "path": "myDirection/myDirection",
+          "meta": {
+            "pageName": "我的带货方向"
+          },
+          "style": {
+            "navigationBarTitleText": "调整带货方向",
+            "backgroundColor": "#F5F5F5",
+            "enablePullDownRefresh": false,
+            "navigationStyle": "custom"
+          }
+        },
+        {
+          "path": "myDirection/addDirection",
+          "meta": {
+            "pageName": "选择带货类目"
+          },
+          "style": {
+            "navigationBarTitleText": "选择带货类目",
+            "backgroundColor": "#F5F5F5",
+            "enablePullDownRefresh": false
+          }
+        },
+        {
+          "path": "displayWindow/history",
+          "meta": {
+            "pageName": "近3天升佣记录"
+          },
+          "style": {
+            "navigationBarTitleText": "近3天升佣记录",
+            "enablePullDownRefresh": false
+          }
+        },
+        //        {
+        //          "path": "displayWindow/course",
+        //          "meta": {
+        //            "pageName": "升佣教程"
+        //          },
+        //          "style": {
+        //            "navigationBarTitleText": "升佣教程",
+        //            "enablePullDownRefresh": true
+        //          }
+        //        },
+        {
+          "path": "displayWindow/newIndex",
+          "style": {
+            "navigationBarTitleText": "橱窗管理",
+            "enablePullDownRefresh": true,
+            "navigationStyle": "custom"
+          }
+        },
+        //        {
+        //          "path": "displayWindow/generate",
+        //          "style": {
+        //            "navigationBarTitleText": "蝉选·高佣检测"
+        //          }
+        //        },
+        //        {
+        //          "path": "displayWindow/result",
+        //          "style": {
+        //            "navigationBarTitleText": "蝉选·高佣检测"
+        //          }
+        //        },
+        {
+          "path": "douyin/index",
+          "meta": {
+            "pageName": "账号管理"
+          },
+          "style": {
+            "navigationBarTitleText": "账号管理",
+            "backgroundColor": "#F5F5F5",
+            "enablePullDownRefresh": true
+          }
+        },
+        {
+          "path": "douyin/detail",
+          "style": {
+            "navigationBarTitleText": "账号详情",
+            "backgroundColor": "#F5F5F5",
+            "enablePullDownRefresh": false,
+            "navigationStyle": "custom"
+          }
+        },
+        {
+          "path": "goods/detail",
+          "meta": {
+            "pageName": "商品详情"
+          },
+          "style": {
+            "navigationBarTitleText": "商品详情",
+            "navigationStyle": "custom"
+          }
+        },
+        {
+          "path": "collection/index",
+          "meta": {
+            "pageName": "我的收藏"
+          },
+          "style": {
+            "navigationBarTitleText": "我的收藏",
+            "backgroundColor": "#F5F5F5",
+            "enablePullDownRefresh": true
+          }
+        },
+        {
+          "path": "take-sample/index",
+          "meta": {
+            "pageName": "申请样品"
+          },
+          "style": {
+            "navigationBarTitleText": "申请样品"
+          }
+        },
+        {
+          "path": "take-sample/buySample",
+          "meta": {
+            "pageName": "成本购样"
+          },
+          "style": {
+            "navigationBarTitleText": "成本购样"
+          }
+        },
+        {
+          "path": "take-sample/shareEarn",
+          "meta": {
+            "pageName": "分享赚"
+          },
+          "style": {
+            "navigationBarTitleText": "成本购样"
+          }
+        },
+        {
+          "path": "take-sample/address-edit",
+          "meta": {
+            "pageName": "收货地址编辑"
+          },
+          "style": {
+            "navigationBarTitleText": "收货地址编辑",
+            "backgroundColor": "#F5F5F5"
+          }
+        },
+        {
+          "path": "seeHotGoods/talent-new-manage",
+          "meta": {
+            "pageName": "关注达人"
+          },
+          "style": {
+            "navigationBarTitleText": "关注达人",
+            "backgroundColor": "#F5F5F5",
+            "enablePullDownRefresh": false,
+            "disableScroll": true
+          }
+        },
+        {
+          "path": "seeHotGoods/add-talent",
+          "meta": {
+            "pageName": "添加达人"
+          },
+          "style": {
+            "navigationBarTitleText": "添加达人",
+            "backgroundColor": "#F5F5F5",
+            "enablePullDownRefresh": false
+          }
+        },
+        {
+          "path": "hotCake/index",
+          "meta": {
+            "pageName": "蝉选榜单"
+          },
+          "style": {
+            "navigationBarTitleText": "蝉选榜单",
+            "backgroundColor": "#F5F5F5",
+            "onReachBottomDistance": 20,
+            "enablePullDownRefresh": false,
+            "navigationStyle": "custom"
+          }
+        },
+        {
+          "path": "shop/detail",
+          "meta": {
+            "pageName": "店铺详情"
+          },
+          "style": {
+            "navigationBarTitleText": "店铺详情",
+            "backgroundColor": "#F5F5F5",
+            "enablePullDownRefresh": false
+          }
+        },
+        {
+          "path": "goods/evaluate",
+          "meta": {
+            "pageName": "买家评价"
+          },
+          "style": {
+            "navigationBarTitleText": "买家评价"
+          }
+        },
+        {
+          "path": "licenseAgreement/index",
+          "meta": {
+            "pageName": "经营服务合作协议"
+          },
+          "style": {
+            "navigationBarTitleText": "经营服务合作协议",
+            "backgroundColor": "#F5F5F5",
+            "enablePullDownRefresh": false
+          }
+        },
+        {
+          "path": "money/index",
+          "meta": {
+            "pageName": "分享赚"
+          },
+          "style": {
+            "navigationBarTitleText": "分享赚",
+            "backgroundColor": "#F5F5F5",
+            "onReachBottomDistance": 20,
+            "enablePullDownRefresh": true
+          }
+        },
+        {
+          "path": "column/index",
+          "meta": {
+            "pageName": "栏目详情"
+          },
+          "style": {
+            "navigationBarTitleText": "栏目详情"
+          }
+        },
+        {
+          "path": "column/sample",
+          "meta": {
+            "pageName": "栏目详情"
+          },
+          "style": {
+            "navigationBarTitleText": "栏目详情"
+          }
+        },
+        {
+          "path": "showcase/goods",
+          "meta": {
+            "pageName": "橱窗商品推荐"
+          },
+          "style": {
+            "navigationBarTitleText": "橱窗商品推荐",
+            "onReachBottomDistance": 20,
+            "backgroundColor": "#F5F5F5"
+          }
+        },
+        {
+          "path": "addShowcase/error",
+          "meta": {
+            "pageName": "失败原因"
+          },
+          "style": {
+            "navigationBarTitleText": "失败原因",
+            "backgroundColor": "#F5F5F5",
+            "enablePullDownRefresh": false
+          }
+        },
+        {
+          "path": "pallet/index",
+          "meta": {
+            "pageName": "商品货盘"
+          },
+          "style": {
+            "navigationBarTitleText": "商品货盘",
+            "backgroundColor": "#F5F5F5",
+            "enablePullDownRefresh": false
+          }
+        },
+        {
+          "path": "pallet/copy-pallet",
+          "meta": {
+            "pageName": "直播货盘"
+          },
+          "style": {
+            "navigationBarTitleText": "直播货盘",
+            "backgroundColor": "#F5F5F5",
+            "enablePullDownRefresh": false,
+            "navigationStyle": "custom"
+          }
+        },
+        {
+          "path": "qiepian/index",
+          "meta": {
+            "pageName": "蝉选·直播切片"
+          },
+          "style": {
+            "navigationBarTitleText": "蝉选·直播切片",
+            "backgroundColor": "#F5F5F5",
+            "enablePullDownRefresh": false
+          }
+        },
+        {
+          "path": "qiepian/public-account-webview",
+          "meta": {
+            "pageName": "蝉选·直播切片"
+          },
+          "style": {
+            "navigationBarTitleText": "蝉选·直播切片",
+            "backgroundColor": "#F5F5F5",
+            "enablePullDownRefresh": false
+          }
+        },
+        {
+          "path": "qiepian/qiepian-login",
+          "meta": {
+            "pageName": "蝉选·直播切片·登录"
+          },
+          "style": {
+            "navigationBarTitleText": "蝉选·直播切片·登录",
+            "backgroundColor": "#F5F5F5",
+            "enablePullDownRefresh": false
+          }
+        },
+        {
+          "path": "qiepian/check-bind-wechat",
+          "meta": {
+            "pageName": "蝉选·直播切片"
+          },
+          "style": {
+            "navigationBarTitleText": "蝉选·直播切片",
+            "backgroundColor": "#F5F5F5",
+            "enablePullDownRefresh": false
+          }
+        },
+        {
+          "path": "qiepian/tools",
+          "meta": {
+            "pageName": "切片工具"
+          },
+          "style": {
+            "navigationBarTitleText": "切片工具",
+            "backgroundColor": "#F5F5F5",
+            "enablePullDownRefresh": false
+          }
+        },
+        {
+          "path": "qiepian/transit-peiyin",
+          "meta": {
+            "pageName": "切片工具-配音工具"
+          },
+          "style": {
+            "navigationBarTitleText": "切片工具-配音工具",
+            "backgroundColor": "#F5F5F5",
+            "enablePullDownRefresh": false
+          }
+        },
+        {
+          "path": "qiepian/to-playlet",
+          "meta": {
+            "pageName": "短剧"
+          },
+          "style": {
+            "navigationBarTitleText": "短剧",
+            "backgroundColor": "#F5F5F5",
+            "enablePullDownRefresh": false
+          }
+        },
+        {
+          "path": "qiepian/to-xiaoetong",
+          "meta": {
+            "pageName": "小鹅通"
+          },
+          "style": {
+            "navigationBarTitleText": "小鹅通",
+            "backgroundColor": "#F5F5F5",
+            "enablePullDownRefresh": false
+          }
+        },
+        {
+          "path": "goods/similar",
+          "meta": {
+            "pageName": "相似高佣"
+          },
+          "style": {
+            "navigationBarTitleText": "相似高佣",
+            "backgroundColor": "#F5F5F5",
+            "enablePullDownRefresh": false
+          }
+        },
+        {
+          "path": "wechat-update/index",
+          "meta": {
+            "pageName": "微信下载"
+          },
+          "style": {
+            "navigationBarTitleText": "微信下载",
+            "backgroundColor": "#f5f5f5"
+          }
+        },
+        {
+          "path": "qiepian/transit",
+          "meta": {
+            "pageName": "蝉选切片"
+          },
+          "style": {
+            "navigationBarTitleText": "蝉选切片",
+            "backgroundColor": "#F5F5F5",
+            "enablePullDownRefresh": false
+          }
+        },
+        {
+          "path": "qiepian/to-live-page",
+          "meta": {
+            "pageName": "蝉选·直播切片"
+          },
+          "style": {
+            "navigationBarTitleText": "蝉选·直播切片",
+            "backgroundColor": "#F5F5F5",
+            "enablePullDownRefresh": false
+          }
+        },
+        {
+          "path": "order/detail",
+          "meta": {
+            "pageName": "订单明细"
+          },
+          "style": {
+            "navigationBarTitleText": "订单明细",
+            "backgroundColor": "#F5F5F5",
+            "enablePullDownRefresh": false
+          }
+        },
+        {
+          "path": "config/index",
+          "meta": {
+            "pageName": "系统设置"
+          },
+          "style": {
+            "navigationStyle": "custom",
+            "navigationBarTitleText": "系统设置",
+            "backgroundColor": "#F5F5F5",
+            "enablePullDownRefresh": false
+          }
+        },
+        {
+          "path": "config/about",
+          "meta": {
+            "pageName": "关于我们"
+          },
+          "style": {
+            "navigationBarTitleText": "关于我们",
+            "backgroundColor": "#F5F5F5",
+            "enablePullDownRefresh": false
+          }
+        },
+        {
+          "path": "config/face",
+          "meta": {
+            "pageName": "实名认证"
+          },
+          "style": {
+            "navigationBarTitleText": "实名认证",
+            "backgroundColor": "#F5F5F5",
+            "enablePullDownRefresh": false
+          }
+        },
+        {
+          "path": "mission/index",
+          "meta": {
+            "pageName": "任务中心"
+          },
+          "style": {
+            "navigationBarTitleText": "任务中心"
+          }
+        },
+        {
+          "path": "category/index",
+          "meta": {
+            "pageName": "分类"
+          },
+          "style": {
+            "navigationBarTitleText": "分类",
+            "backgroundColor": "#F5F5F5",
+            "onReachBottomDistance": 20
+          }
+        }
+      ]
+    },
+    {
+      "root": "pages_instool",
+      "pages": [
+        {
+          "path": "instool/index",
+          "meta": {
+            "pageName": "蝉选团长"
+          },
+          "style": {
+            "navigationStyle": "custom",
+            "navigationBarTitleText": "蝉选",
+            "enablePullDownRefresh": true,
+            "backgroundColor": "#F5F5F5"
+          }
+        },
+        {
+          "path": "instool/data/recordDetail",
+          "meta": {
+            "pageName": "蝉选团长-记录详情"
+          },
+          "style": {
+            "navigationBarTitleText": "记录详情"
+          }
+        },
+        {
+          "path": "instool/talent/query",
+          "meta": {
+            "pageName": "蝉选团长-搜索"
+          },
+          "style": {
+            "navigationBarTitleText": "搜索"
+          }
+        },
+        {
+          "path": "instool/goods/query/index",
+          "meta": {
+            "pageName": "蝉选团长-搜索"
+          },
+          "style": {
+            "navigationBarTitleText": "搜索"
+          }
+        },
+        {
+          "path": "instool/goods/pallet",
+          "meta": {
+            "pageName": "蝉选团长-货盘"
+          },
+          "style": {
+            "navigationBarTitleText": "货盘"
+          }
+        },
+        {
+          "path": "instool/goods/goodsPallet",
+          "meta": {
+            "pageName": "蝉选团长-货盘"
+          },
+          "style": {
+            "navigationBarTitleText": "货盘"
+          }
+        },
+        {
+          "path": "instool/talent/detail",
+          "meta": {
+            "pageName": "蝉选团长-详情"
+          },
+          "style": {
+            "navigationBarTitleText": "详情"
+          }
+        },
+        {
+          "path": "instool/talent/like",
+          "meta": {
+            "pageName": "蝉选团长-带货偏好"
+          },
+          "style": {
+            "navigationBarTitleText": "带货偏好"
+          }
+        },
+        {
+          "path": "instool/mine/viewLog",
+          "meta": {
+            "pageName": "蝉选团长-达人查看日志"
+          },
+          "style": {
+            "navigationBarTitleText": "达人查看日志"
+          }
+        },
+        {
+          "path": "instool/fav/index",
+          "meta": {
+            "pageName": "蝉选团长-收藏"
+          },
+          "style": {
+            "navigationBarTitleText": "收藏",
+            "backgroundColor": "#f5f5f5"
+          }
+        },
+        {
+          "path": "instool/fav/detail",
+          "meta": {
+            "pageName": "蝉选团长-货盘详情"
+          },
+          "style": {
+            "navigationBarTitleText": "货盘详情",
+            "backgroundColor": "#f5f5f5"
+          }
+        },
+        {
+          "path": "instool/goods/pushConfig",
+          "meta": {
+            "pageName": "蝉选团长-推送配置"
+          },
+          "style": {
+            "navigationBarTitleText": "推送配置",
+            "backgroundColor": "#f5f5f5",
+            "onReachBottomDistance": 20,
+            "enablePullDownRefresh": true
+          }
+        },
+        {
+          "path": "instool/goods/recommendGood",
+          "meta": {
+            "pageName": "蝉选团长-推荐商品"
+          },
+          "style": {
+            "navigationBarTitleText": "推荐商品",
+            "backgroundColor": "#f5f5f5"
+          }
+        }
+      ]
+    },
+    {
+      "root": "pages_activity",
+      "pages": [
+        {
+          "path": "order-rewards/index",
+          "meta": {
+            "pageName": "出单奖励"
+          },
+          "style": {
+            "navigationBarTitleText": "出单奖励",
+            "enablePullDownRefresh": false,
+            "backgroundColor": "#fff",
+            "navigationStyle": "custom"
+          }
+        },
+        {
+          "path": "promotion-competition/guide",
+          "meta": {
+            "pageName": "报名等级说明"
+          },
+          "style": {
+            "navigationStyle": "default",
+            "navigationBarTitleText": "报名等级说明",
+            "enablePullDownRefresh": false,
+            "backgroundColor": "#fff"
+          }
+        },
+        {
+          "path": "promotion-competition/rules",
+          "meta": {
+            "pageName": "蝉选晋级赛规则"
+          },
+          "style": {
+            "navigationStyle": "default",
+            "navigationBarTitleText": "蝉选晋级赛规则",
+            "enablePullDownRefresh": false,
+            "backgroundColor": "#fff"
+          }
+        },
+        {
+          "path": "guangguang/index",
+          "meta": {
+            "pageName": "逛逛签约"
+          },
+          "style": {
+            "navigationStyle": "default",
+            "navigationBarTitleText": "逛逛签约",
+            "enablePullDownRefresh": false,
+            "backgroundColor": "#fff"
+          }
+        },
+        {
+          "path": "promotion-competition/test-pop",
+          "style": {
+            "navigationStyle": "default",
+            "navigationBarTitleText": "pop",
+            "enablePullDownRefresh": true,
+            "backgroundColor": "#ff5e5e"
+          }
+        },
+        {
+          "path": "double-eleven/index",
+          "meta": {
+            "pageName": "超级双十一"
+          },
+          "style": {
+            "navigationStyle": "default",
+            "navigationBarTitleText": "超级双十一",
+            "enablePullDownRefresh": true,
+            "backgroundColor": "#ff5e5e"
+          }
+        },
+        {
+          "path": "dk-invite/index",
+          "meta": {
+            "pageName": "抖客拉新"
+          },
+          "style": {
+            "navigationStyle": "default",
+            "navigationBarTitleText": "抖客拉新",
+            "enablePullDownRefresh": true,
+            "backgroundColor": "#F5F5F5"
+          }
+        },
+        {
+          "path": "dy-cid/index",
+          "meta": {
+            "pageName": "CID橱窗升佣"
+          },
+          "style": {
+            "navigationStyle": "default",
+            "navigationBarTitleText": "橱窗升佣",
+            "enablePullDownRefresh": true,
+            "backgroundColor": "#F5F5F5"
+          }
+        },
+        {
+          "path": "lottery/index",
+          "meta": {
+            "pageName": "蝉选抽奖"
+          },
+          "style": {
+            "navigationStyle": "default",
+            "navigationBarTitleText": "蝉选抽奖",
+            "enablePullDownRefresh": true,
+            "backgroundColor": "#F5F5F5"
+          }
+        },
+        {
+          "path": "lottery/rules",
+          "meta": {
+            "pageName": "蝉选抽奖规则"
+          },
+          "style": {
+            "navigationStyle": "default",
+            "navigationBarTitleText": "蝉选抽奖规则",
+            "enablePullDownRefresh": true,
+            "backgroundColor": "#F5F5F5"
+          }
+        },
+        {
+          "path": "lottery/video",
+          "meta": {
+            "pageName": "视频号"
+          },
+          "style": {
+            "navigationStyle": "default",
+            "navigationBarTitleText": "视频号",
+            "enablePullDownRefresh": true,
+            "backgroundColor": "#F5F5F5"
+          }
+        },
+        {
+          "path": "annual-report/index",
+          "meta": {
+            "pageName": "抖音年度报告"
+          },
+          "style": {
+            "navigationStyle": "default",
+            "navigationBarTitleText": "抖音年度报告",
+            "enablePullDownRefresh": true,
+            "backgroundColor": "#F5F5F5"
+          }
+        },
+        {
+          "path": "annual-report-2023/index",
+          "meta": {
+            "pageName": "蝉选2023达人年度报告"
+          },
+          "style": {
+            "navigationStyle": "default",
+            "navigationBarTitleText": "蝉选",
+            "enablePullDownRefresh": false,
+            "backgroundColor": "#F5F5F5"
+          }
+        },
+        {
+          "path": "annual-report-2023/self-protect-guide",
+          "meta": {
+            "pageName": "个人信息保护指引"
+          },
+          "style": {
+            "navigationStyle": "default",
+            "navigationBarTitleText": "个人信息保护指引",
+            "enablePullDownRefresh": false,
+            "backgroundColor": "#F5F5F5"
+          }
+        },
+        {
+          "path": "annual-report-2023/save-pic",
+          "meta": {
+            "pageName": "抖音年度报告-保存报告页"
+          },
+          "style": {
+            "navigationStyle": "default",
+            "navigationBarTitleText": "下载你的年度报告",
+            "enablePullDownRefresh": false,
+            "backgroundColor": "#F5F5F5"
+          }
+        },
+        {
+          "path": "annual-report-2023/share-friend",
+          "meta": {
+            "pageName": "抖音年度报告-分享朋友"
+          },
+          "style": {
+            "navigationStyle": "default",
+            "navigationBarTitleText": "分享朋友",
+            "enablePullDownRefresh": false,
+            "backgroundColor": "#F5F5F5"
+          }
+        },
+        {
+          "path": "pull-new/index",
+          "meta": {
+            "pageName": "拉新活动"
+          },
+          "style": {
+            "navigationStyle": "custom",
+            "navigationBarTitleText": "拉新活动",
+            "enablePullDownRefresh": true
+          }
+        },
+        {
+          "path": "pull-new/invited-friend",
+          "meta": {
+            "pageName": "邀请好友"
+          },
+          "style": {
+            "navigationStyle": "default",
+            "navigationBarTitleText": "邀请好友",
+            "backgroundColor": "#F5F5F5",
+            "enablePullDownRefresh": false
+          }
+        },
+        {
+          "path": "partnership-plan/index",
+          "meta": {
+            "pageName": "蝉选·合伙人计划"
+          },
+          "style": {
+            "navigationBarTitleText": "蝉选·合伙人计划",
+            "backgroundColor": "#F5F5F5",
+            "enablePullDownRefresh": false,
+            "navigationStyle": "custom"
+          }
+        },
+        {
+          "path": "promotion-competition/index",
+          "meta": {
+            "pageName": "电商学员晋级赛"
+          },
+          "style": {
+            "navigationBarTitleText": "电商学员晋级赛",
+            "backgroundColor": "#F5F5F5",
+            "enablePullDownRefresh": false,
+            "navigationStyle": "custom"
+          }
+        },
+        {
+          "path": "promotion-competition/history",
+          "style": {
+            "navigationBarTitleText": "电商学员晋级赛-上期榜单",
+            "backgroundColor": "#F5F5F5",
+            "enablePullDownRefresh": false,
+            "navigationStyle": "custom"
+          }
+        },
+        {
+          "path": "promotion-competition/plus",
+          "style": {
+            "navigationBarTitleText": "电商学员晋级赛-附加赛",
+            "backgroundColor": "#F5F5F5",
+            "enablePullDownRefresh": false,
+            "navigationStyle": "custom"
+          }
+        },
+        {
+          "path": "activity-list/index",
+          "meta": {
+            "pageName": "蝉选活动列表页"
+          },
+          "style": {
+            "navigationBarTitleText": "蝉选活动列表页",
+            "backgroundColor": "#F5F5F5",
+            "enablePullDownRefresh": false,
+            "navigationStyle": "custom"
+          }
+        },
+        {
+          "path": "thousand-competition/index",
+          "meta": {
+            "pageName": "千人带货大赛"
+          },
+          "style": {
+            "navigationBarTitleText": "千人带货大赛",
+            "backgroundColor": "#FF5628",
+            "enablePullDownRefresh": false,
+            "navigationStyle": "custom"
+          }
+        },
+        {
+          "path": "thousand-competition/guide",
+          "meta": {
+            "pageName": "千人竞技大赛攻略"
+          },
+          "style": {
+            "navigationBarTitleText": "千人竞技大赛",
+            "backgroundColor": "#FF5628",
+            "enablePullDownRefresh": false,
+            "navigationStyle": "custom"
+          }
+        }
+      ]
+    },
+    {
+      "root": "pages_video_tools",
+      "pages": [
+        {
+          "path": "tools/index",
+          "meta": {
+            "pageName": "工具箱"
+          },
+          "style": {
+            "navigationBarTitleText": "工具箱",
+            "backgroundColor": "#F5F5F5",
+            "enablePullDownRefresh": false,
+            "navigationStyle": "custom"
+          }
+        },
+        {
+          "path": "tools/innovate",
+          "meta": {
+            "pageName": "创作工具"
+          },
+          "style": {
+            "navigationBarTitleText": "创作工具",
+            "backgroundColor": "#F5F5F5",
+            "enablePullDownRefresh": false,
+            "navigationStyle": "custom"
+          }
+        },
+        {
+          "path": "tools/copywriting-detail",
+          "meta": {
+            "pageName": "文案详情"
+          },
+          "style": {
+            "navigationBarTitleText": "文案详情",
+            "backgroundColor": "#F5F5F5",
+            "enablePullDownRefresh": false
+          }
+        },
+        {
+          "path": "tools/classroom",
+          "meta": {
+            "pageName": "变现课堂"
+          },
+          "style": {
+            "navigationBarTitleText": "变现课堂",
+            "backgroundColor": "#F5F5F5",
+            "enablePullDownRefresh": false
+          }
+        },
+        {
+          "path": "tools/text-generate",
+          "style": {
+            "navigationBarTitleText": "短视频带货文案生成",
+            "backgroundColor": "#FFFFFF",
+            "enablePullDownRefresh": false
+          }
+        },
+        {
+          "path": "tools/video-text-detail",
+          "meta": {
+            "pageName": "文案详情"
+          },
+          "style": {
+            "navigationBarTitleText": "文案详情",
+            "backgroundColor": "#FFFFFF",
+            "enablePullDownRefresh": false,
+            "navigationStyle": "custom"
+          }
+        },
+        {
+          "path": "tools/video-script-detail",
+          "meta": {
+            "pageName": "视频脚本详情"
+          },
+          "style": {
+            "navigationBarTitleText": "视频脚本详情",
+            "backgroundColor": "#FFFFFF",
+            "enablePullDownRefresh": false,
+            "navigationStyle": "custom"
+          }
+        },
+        {
+          "path": "tools/calculateRoi",
+          "meta": {
+            "pageName": "保本ROI计算器"
+          },
+          "style": {
+            "navigationBarTitleText": "保本ROI计算器"
+          }
+        },
+        {
+          "path": "duplication_detection/index",
+          "meta": {
+            "pageName": "去重检测"
+          },
+          "style": {
+            "navigationBarTitleText": "去重检测",
+            "backgroundColor": "#F5F5F5",
+            "enablePullDownRefresh": false,
+            "navigationStyle": "custom"
+          }
+        },
+        {
+          "path": "duplication_detection/detection-result",
+          "meta": {
+            "pageName": "蝉选视频检测"
+          },
+          "style": {
+            "navigationBarTitleText": "蝉选视频检测",
+            "backgroundColor": "#F5F5F5",
+            "enablePullDownRefresh": false,
+            "navigationStyle": "custom"
+          }
+        }
+      ]
+    },
+    {
+      "root": "package_external",
+      "pages": [
+        {
+          "path": "link/index",
+          "style": {
+            "backgroundColor": "#F5F5F5",
+            "enablePullDownRefresh": false
+          }
+        }
+      ]
+    },
+    {
+      "root": "pagesB",
+      "pages": [
+        {
+          "path": "wxShop/index",
+          "meta": {
+            "pageName": "小店授权测试"
+          },
+          "style": {
+            "navigationBarTitleText": "小店授权测试",
+            "enablePullDownRefresh": true
+          }
+        },
+        {
+          "path": "mine/getSamples/index",
+          "meta": {
+            "pageName": "样品管理"
+          },
+          "style": {
+            "navigationBarTitleText": "样品管理",
+            "enablePullDownRefresh": true
+          }
+        },
+        {
+          "path": "mine/getSamples/detail",
+          "meta": {
+            "pageName": "领样详情"
+          },
+          "style": {
+            "navigationBarTitleText": "领样详情",
+            "backgroundColor": "#F5F5F5",
+            "enablePullDownRefresh": true
+          }
+        },
+        {
+          "path": "mine/getSamples/logistics",
+          "meta": {
+            "pageName": "物流详情"
+          },
+          "style": {
+            "navigationBarTitleText": "物流详情",
+            "backgroundColor": "#F5F5F5",
+            "enablePullDownRefresh": true
+          }
+        },
+        {
+          "path": "mine/getSamples/refund",
+          "meta": {
+            "pageName": "退款详情"
+          },
+          "style": {
+            "navigationBarTitleText": "退款详情",
+            "backgroundColor": "#F5F5F5",
+            "enablePullDownRefresh": true
+          }
+        },
+        {
+          "path": "mine/wallet/index",
+          "meta": {
+            "pageName": "用户钱包"
+          },
+          "style": {
+            "navigationBarTitleText": "用户钱包",
+            "backgroundColor": "#F5F5F5"
+          }
+        },
+        {
+          "path": "mine/qp-wallet/index",
+          "meta": {
+            "pageName": "切片钱包"
+          },
+          "style": {
+            "navigationBarTitleText": "切片钱包",
+            "backgroundColor": "#F5F5F5"
+          }
+        },
+        {
+          "path": "mine/qp-wallet/detail",
+          "meta": {
+            "pageName": "钱包详情"
+          },
+          "style": {
+            "navigationBarTitleText": "钱包详情",
+            "backgroundColor": "#F5F5F5"
+          }
+        },
+        {
+          "path": "mine/reflect/index",
+          "meta": {
+            "pageName": "提现"
+          },
+          "style": {
+            "navigationBarTitleText": "提现",
+            "backgroundColor": "#F5F5F5",
+            "navigationStyle": "custom"
+          }
+        },
+        {
+          "path": "mine/reflect/account",
+          "meta": {
+            "pageName": "提现"
+          },
+          "style": {
+            "navigationBarTitleText": "提现",
+            "backgroundColor": "#F5F5F5",
+            "navigationStyle": "custom"
+          }
+        },
+        {
+          "path": "mine/reflect/add-account",
+          "meta": {
+            "pageName": "添加账号"
+          },
+          "style": {
+            "navigationBarTitleText": "添加账号",
+            "backgroundColor": "#F5F5F5"
+          }
+        },
+        {
+          "path": "mine/reflect/detail",
+          "meta": {
+            "pageName": "数据明细"
+          },
+          "style": {
+            "navigationBarTitleText": "数据明细",
+            "backgroundColor": "#F5F5F5"
+          }
+        },
+        {
+          "path": "materialLibrary/index",
+          "meta": {
+            "pageName": "素材"
+          },
+          "style": {
+            "navigationBarTitleText": "素材",
+            "navigationStyle": "custom",
+            "backgroundColor": "#FFF",
+            "onReachBottomDistance": 20,
+            "enablePullDownRefresh": false
+          }
+        },
+        {
+          "path": "ding/index",
+          "meta": {
+            "pageName": "盯对标"
+          },
+          "style": {
+            "navigationBarTitleText": "盯对标",
+            "navigationStyle": "custom",
+            "backgroundColor": "#FFF",
+            "onReachBottomDistance": 20,
+            "enablePullDownRefresh": false
+          }
+        },
+        {
+          "path": "qiepian/material-detail/index",
+          "meta": {
+            "pageName": "素材详情"
+          },
+          "style": {
+            "navigationBarTitleText": "素材详情",
+            "backgroundColor": "#F5F5F5",
+            "enablePullDownRefresh": false
+          }
+        },
+        {
+          "path": "qiepian/goods-details/index",
+          "meta": {
+            "pageName": "切片详情页"
+          },
+          "style": {
+            "backgroundColor": "#F5F5F5",
+            "enablePullDownRefresh": false,
+            "navigationStyle": "custom"
+          }
+        },
+        {
+          "path": "qiepian/live-footage/index",
+          "meta": {
+            "pageName": "直播素材"
+          },
+          "style": {
+            "navigationBarTitleText": "直播素材",
+            "backgroundColor": "#F5F5F5",
+            "enablePullDownRefresh": false
+          }
+        },
+        {
+          "path": "notice/index",
+          "meta": {
+            "pageName": "通知详情"
+          },
+          "style": {
+            "navigationBarTitleText": "通知详情",
+            "backgroundColor": "#F5F5F5",
+            "onReachBottomDistance": 20,
+            "enablePullDownRefresh": false
+          }
+        },
+        {
+          "path": "valuation/result",
+          "style": {
+            "navigationBarTitleText": "蝉选·账号估值",
+            "backgroundColor": "#F5F5F5",
+            "enablePullDownRefresh": false,
+            "navigationStyle": "custom"
+          }
+        },
+        {
+          "path": "valuation/index",
+          "style": {
+            "navigationBarTitleText": "蝉选·账号估值",
+            "backgroundColor": "#F5F5F5",
+            "enablePullDownRefresh": false
+          }
+        },
+        {
+          "path": "valuation/generate",
+          "style": {
+            "navigationBarTitleText": "蝉选·账号估值",
+            "backgroundColor": "#F5F5F5",
+            "enablePullDownRefresh": false
+          }
+        },
+        {
+          "path": "valuation/circle-progress",
+          "style": {
+            "navigationBarTitleText": "蝉选·账号估值",
+            "backgroundColor": "#F5F5F5",
+            "enablePullDownRefresh": false
+          }
+        },
+        {
+          "path": "valuation/history",
+          "style": {
+            "navigationBarTitleText": "账号估值历史",
+            "backgroundColor": "#F5F5F5",
+            "enablePullDownRefresh": false
+          }
+        },
+        {
+          "path": "earnings/index",
+          "style": {
+            "navigationBarTitleText": "收益",
+            "backgroundColor": "#F5F5F5",
+            "enablePullDownRefresh": false,
+            "navigationStyle": "custom"
+          }
+        },
+        {
+          "path": "earnings/data-declaration-example",
+          "style": {
+            "navigationBarTitleText": "数据说明"
+          }
+        },
+        {
+          "path": "earnings/earnings-details",
+          "style": {
+            "navigationBarTitleText": "出单商品分析",
+            "backgroundColor": "#F5F5F5",
+            "enablePullDownRefresh": false,
+            "navigationStyle": "custom"
+          }
+        },
+        {
+          "path": "highCommissionBatchSearch/index",
+          "style": {
+            "navigationBarTitleText": "批量查高佣",
+            "backgroundColor": "#F5F5F5",
+            "enablePullDownRefresh": false
+          }
+        },
+        {
+          "path": "goodsAnalysis/good-index",
+          "meta": {
+            "pageName": "商品分析"
+          },
+          "style": {
+            "navigationBarTitleText": "商品分析"
+          }
+        },
+        {
+          "path": "goodsAnalysis/account-index",
+          "meta": {
+            "pageName": "账号分析"
+          },
+          "style": {
+            "navigationBarTitleText": "账号分析"
+          }
+        },
+        {
+          "path": "goodsAnalysis/store-index",
+          "meta": {
+            "pageName": "店铺分析"
+          },
+          "style": {
+            "navigationBarTitleText": "店铺分析"
+          }
+        },
+        {
+          "path": "mine/index",
+          "meta": {
+            "pageName": "我的"
+          },
+          "style": {
+            "navigationBarTitleText": "我的",
+            "navigationStyle": "custom",
+            "backgroundColor": "#F5F5F5",
+            "enablePullDownRefresh": true,
+            "navigationBarBackgroundColor": "#ffffff",
+            "navigationBarTextStyle": "black"
+          }
+        },
+        {
+          "path": "team-invite/index",
+          "meta": {
+            "pageName": "团队邀请"
+          }
+        },
+        {
+          "path": "feedback/index",
+          "meta": {
+            "pageName": "我的客服"
+          },
+          "style": {
+            "navigationStyle": "custom",
+            "navigationBarTitleText": "我的客服",
+            "backgroundColor": "#F2F3F5"
+          }
+        },
+        {
+          "path": "feedback/detail",
+          "meta": {
+            "pageName": "反馈详情"
+          },
+          "style": {
+            "navigationBarTitleText": "反馈详情",
+            "backgroundColor": "#F2F3F5"
+          }
+        }
+      ]
+    },
+    {
+      "root": "pages_douke",
+      "pages": [
+        {
+          "path": "accredit",
+          "meta": {
+            "pageName": "抖客授权"
+          },
+          "style": {
+            "navigationBarTitleText": "抖客授权",
+            "backgroundColor": "#F5F5F5",
+            "enablePullDownRefresh": true
+          }
+        },
+        {
+          "path": "promotion",
+          "meta": {
+            "pageName": "推广位设置"
+          },
+          "style": {
+            "navigationBarTitleText": "推广位设置",
+            "backgroundColor": "#F5F5F5",
+            "enablePullDownRefresh": true
+          }
+        }
+      ]
+    },
+    {
+      "root": "pages_points",
+      "pages": [
+        {
+          "path": "points-center",
+          "meta": {
+            "pageName": "积分中心"
+          },
+          "style": {
+            "navigationBarTitleText": "积分中心",
+            "navigationStyle": "custom"
+          }
+        },
+        {
+          "path": "points-mall",
+          "meta": {
+            "pageName": "积分商城"
+          },
+          "style": {
+            "navigationBarTitleText": "积分商城",
+            "navigationStyle": "custom"
+          }
+        },
+        {
+          "path": "points-detail",
+          "meta": {
+            "pageName": "积分明细"
+          },
+          "style": {
+            "navigationBarTitleText": "积分明细"
+          }
+        },
+        {
+          "path": "points-goods-exchange-detail",
+          "meta": {
+            "pageName": "积分兑换详情"
+          },
+          "style": {
+            "navigationBarTitleText": "积分兑换详情"
+          }
+        },
+        {
+          "path": "points-rules",
+          "meta": {
+            "pageName": "积分规则"
+          },
+          "style": {
+            "navigationBarTitleText": "积分规则"
+          }
+        }
+      ]
+    },
+    {
+      "root": "pages_kuaishou",
+      "pages": [
+        {
+          "path": "home/index",
+          "meta": {
+            "pageName": "选品库"
+          },
+          "style": {
+            "navigationBarTitleText": "选品库",
+            "navigationStyle": "custom"
+          }
+        },
+        {
+          "path": "query/index",
+          "meta": {
+            "pageName": "搜索"
+          },
+          "style": {
+            "navigationBarTitleText": "搜索",
+            "navigationStyle": "custom"
+          }
+        },
+        {
+          "path": "selectGoods/index",
+          "meta": {
+            "pageName": "选品库"
+          },
+          "style": {
+            "navigationBarTitleText": "选品库",
+            "backgroundColor": "#F5F5F5",
+            "enablePullDownRefresh": false,
+            "navigationStyle": "custom"
+          }
+        },
+        {
+          "path": "hotCake/index",
+          "meta": {
+            "pageName": "蝉选榜单"
+          },
+          "style": {
+            "navigationBarTitleText": "蝉选榜单",
+            "backgroundColor": "#F5F5F5",
+            "onReachBottomDistance": 20,
+            "enablePullDownRefresh": false,
+            "navigationStyle": "custom"
+          }
+        },
+        {
+          "path": "mine/index",
+          "meta": {
+            "pageName": "我的"
+          },
+          "style": {
+            "navigationBarTitleText": "我的",
+            "navigationStyle": "custom",
+            "backgroundColor": "#F5F5F5",
+            "enablePullDownRefresh": true,
+            "navigationBarBackgroundColor": "#ffffff",
+            "navigationBarTextStyle": "black"
+          }
+        },
+        {
+          "path": "kuaishou/index",
+          "meta": {
+            "pageName": "Kuai手号管理"
+          },
+          "style": {
+            "navigationBarTitleText": "Kuai手号管理",
+            "backgroundColor": "#F5F5F5",
+            "enablePullDownRefresh": true,
+            "navigationStyle": "custom"
+          }
+        },
+        {
+          "path": "goods/detail",
+          "meta": {
+            "pageName": "商品详情"
+          },
+          "style": {
+            "navigationBarTitleText": "商品详情",
+            "navigationStyle": "custom"
+          }
+        }
+      ]
+    },
+    {
+      "root": "pages_xhs",
+      "pages": [
+        {
+          "path": "home/index",
+          "meta": {
+            "pageName": "选品库"
+          },
+          "style": {
+            "navigationBarTitleText": "选品库",
+            "navigationStyle": "custom"
+          }
+        },
+        {
+          "path": "query/index",
+          "meta": {
+            "pageName": "搜索"
+          },
+          "style": {
+            "navigationBarTitleText": "搜索",
+            "navigationStyle": "custom"
+          }
+        },
+        {
+          "path": "selectGoods/index",
+          "meta": {
+            "pageName": "选品库"
+          },
+          "style": {
+            "navigationBarTitleText": "选品库",
+            "backgroundColor": "#F5F5F5",
+            "enablePullDownRefresh": false,
+            "navigationStyle": "custom"
+          }
+        },
+        {
+          "path": "hotCake/index",
+          "meta": {
+            "pageName": "蝉选榜单"
+          },
+          "style": {
+            "navigationBarTitleText": "蝉选榜单",
+            "backgroundColor": "#F5F5F5",
+            "onReachBottomDistance": 20,
+            "enablePullDownRefresh": false,
+            "navigationStyle": "custom"
+          }
+        },
+        {
+          "path": "mine/index",
+          "meta": {
+            "pageName": "我的"
+          },
+          "style": {
+            "navigationBarTitleText": "我的",
+            "navigationStyle": "custom",
+            "backgroundColor": "#F5F5F5",
+            "enablePullDownRefresh": true,
+            "navigationBarBackgroundColor": "#ffffff",
+            "navigationBarTextStyle": "black"
+          }
+        },
+        {
+          "path": "xhs/index",
+          "meta": {
+            "pageName": "小红书号管理"
+          },
+          "style": {
+            "navigationBarTitleText": "小红书号管理",
+            "backgroundColor": "#F5F5F5",
+            "enablePullDownRefresh": true,
+            "navigationStyle": "custom"
+          }
+        },
+        {
+          "path": "goods/detail",
+          "meta": {
+            "pageName": "商品详情"
+          },
+          "style": {
+            "navigationBarTitleText": "商品详情",
+            "navigationStyle": "custom"
+          }
+        },
+        {
+          "path": "text-generate/index",
+          "meta": {
+            "pageName": "AI文案助手"
+          },
+          "style": {
+            "navigationBarTitleText": "小红书AI文案助手",
+            "backgroundColor": "#F5F5F5",
+            "navigationStyle": "custom"
+          }
+        },
+        {
+          "path": "column/index",
+          "meta": {
+            "pageName": "栏目详情"
+          },
+          "style": {
+            "navigationBarTitleText": "栏目详情",
+            "navigationStyle": "custom"
+          }
+        },
+        {
+          "path": "column/list",
+          "meta": {
+            "pageName": "热门专题"
+          },
+          "style": {
+            "navigationBarTitleText": "热门专题",
+            "onReachBottomDistance": 20,
+            "backgroundColor": "#F5F5F5"
+          }
+        },
+        {
+          "path": "column/sample",
+          "meta": {
+            "pageName": "栏目详情"
+          },
+          "style": {
+            "navigationBarTitleText": "栏目详情"
+          }
+        },
+        {
+          "path": "goods/note-detail",
+          "meta": {
+            "pageName": "笔记详情"
+          },
+          "style": {
+            "navigationBarTitleText": "笔记详情",
+            "navigationStyle": "custom"
+          }
+        }
+      ]
+    },
+    {
+      "root": "pages_earnings",
+      "pages": [
+        {
+          "path": "earnings/index",
+          "style": {
+            "navigationBarTitleText": "收益",
+            "backgroundColor": "#F5F5F5",
+            "enablePullDownRefresh": false,
+            "navigationStyle": "custom"
+          }
+        },
+        {
+          "path": "earnings/earnings-details",
+          "style": {
+            "navigationBarTitleText": "出单商品分析",
+            "backgroundColor": "#F5F5F5",
+            "enablePullDownRefresh": false,
+            "navigationStyle": "custom"
+          }
+        }
+      ]
+    },
+    {
+      "root": "pagesC",
+      "pages": [
+        {
+          "path": "hotCake/index",
+          "meta": {
+            "pageName": "榜单"
+          },
+          "style": {
+            "navigationBarTitleText": "榜单",
+            "backgroundColor": "#F5F5F5",
+            "enablePullDownRefresh": false,
+            "navigationStyle": "custom"
+          }
+        },
+        {
+          "path": "selectGoods/index",
+          "meta": {
+            "pageName": "选品库"
+          },
+          "style": {
+            "navigationBarTitleText": "选品库",
+            "backgroundColor": "#F5F5F5",
+            "enablePullDownRefresh": false,
+            "navigationStyle": "custom"
+          }
+        },
+        {
+          "path": "query/index",
+          "meta": {
+            "pageName": "搜索"
+          },
+          "style": {
+            "navigationBarTitleText": "搜索",
+            "backgroundColor": "#F5F5F5",
+            "enablePullDownRefresh": false,
+            "navigationStyle": "custom"
+          }
+        },
+        {
+          "path": "material/detail",
+          "meta": {
+            "pageName": "素材详情"
+          },
+          "style": {
+            "navigationBarTitleText": "素材详情"
+          }
+        },
+        {
+          "path": "talent/briefReport",
+          "meta": {
+            "pageName": "TA的动态简报"
+          },
+          "style": {
+            "navigationBarTitleText": "TA的动态简报",
+            "navigationStyle": "custom",
+            "backgroundColor": "#F5F5F5",
+            "enablePullDownRefresh": true
+          }
+        },
+        {
+          "path": "talent/index",
+          "meta": {
+            "pageName": "选择要关注的达人"
+          },
+          "style": {
+            "navigationBarTitleText": "选择要关注的达人",
+            "backgroundColor": "#F5F5F5",
+            "enablePullDownRefresh": false,
+            "navigationStyle": "custom"
+          }
+        },
+        {
+          "path": "talent/relatedVideo",
+          "meta": {
+            "pageName": "带货视频"
+          },
+          "style": {
+            "navigationBarTitleText": "带货视频",
+            "backgroundColor": "#F5F5F5",
+            "enablePullDownRefresh": true
+          }
+        }
+      ]
+    }
+  ],
+  "tabBar": {
+    "color": "#1D2129",
+    "selectedColor": "#FF5628",
+    "backgroundColor": "#ffffff",
+    "borderStyle": "black",
+    "list": [
+      {
+        "pagePath": "pages/index/index",
+        "text": "选品",
+        "iconPath": "static/tabbar/home.png",
+        "selectedIconPath": "static/tabbar/home-active.png"
+      },
+      {
+        "pagePath": "pages/materialLibrary/index",
+        "text": "素材",
+        "iconPath": "static/tabbar/material.png",
+        "selectedIconPath": "static/tabbar/material-active.png"
+      },
+      {
+        "pagePath": "pages/order/index",
+        "text": "订单",
+        "iconPath": "static/tabbar/order.png",
+        "selectedIconPath": "static/tabbar/order-active.png"
+      },
+      {
+        "pagePath": "pages/task-center/index",
+        "text": "任务中心",
+        "iconPath": "static/tabbar/task.png",
+        "selectedIconPath": "static/tabbar/task-active.png"
+      },
+      {
+        "pagePath": "pages/mine/index",
+        "text": "我的",
+        "iconPath": "static/tabbar/my.png",
+        "selectedIconPath": "static/tabbar/my-active.png"
+      }
+    ]
+  },
+  "globalStyle": {
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "蝉选",
+    "navigationBarBackgroundColor": "#FFF",
+    "backgroundColor": "#F5F5F5"
+    // #ifdef MP-WEIXIN
+	,
+    "usingComponents": {
+      "cx-video": "plugin://cx-video/cx-video"
+    }
+    // #endif
+  },
+  "preloadRule": {
+    "pages/index/index": {
+      "network": "all",
+      "packages": ["pagesA"]
+    },
+    "pages_activity/thousand-competition/index": {
+      "network": "all",
+      "packages": ["pagesA"]
+    }
+  }
+}

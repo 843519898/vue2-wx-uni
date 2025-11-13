@@ -1,0 +1,14 @@
+*.sh
+node_modules
+lib
+coverage
+*.md
+*.scss
+*.woff
+*.ttf
+dist
+src/components/uni-ec-canvas/echarts.js
+src/components/uni-load-more
+src/components/uni-swipe-action
+src/components/uni-swipe-action-item
+fix/

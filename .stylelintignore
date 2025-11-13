@@ -1,0 +1,11 @@
+*.sh
+node_modules
+lib
+coverage
+*.md
+*.woff
+*.ttf
+src/index.ts
+dist
+cmm-common-lib/**
+fix/

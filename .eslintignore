@@ -1,0 +1,10 @@
+build
+config/*.js
+static/dist
+src/components/uni-ec-canvas/echarts.js
+src/components/mescroll-uni
+fix/
+src/pagesA/displayWindow/cpns/fui-swipe-action
+src/pagesA/goods/components/components
+src/pages_kuaishou/goods/components/components/mp-html
+src/pages_xhs/goods/components/components/mp-html
